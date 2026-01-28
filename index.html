@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Habeeb — Frontend Engineer</title>
+
+  <!-- Remix Icon -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <header class="header" id="header">
+  <nav class="nav container">
+    
+    <!-- Logo / Brand -->
+    <a href="#" class="nav__logo">
+      Habeeb<span>.</span>
+    </a>
+
+    <!-- Navigation Menu -->
+    <div class="nav__menu" id="nav-menu">
+      <ul class="nav__list">
+        <li><a href="#home" class="nav__link active-link">Home</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#experience" class="nav__link">Experience</a></li>
+        <li><a href="#contact" class="nav__link nav__cta">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Mobile Toggle -->
+    <div class="nav__toggle" id="nav-toggle">
+      <i class="ri-menu-3-line"></i>
+    </div>
+
+  </nav>
+</header>
+
+<main>
+ <section class="hero section" id="home">
+  <div class="hero__container container">
+
+    <!-- Text Content -->
+    <div class="hero__content">
+      <span class="hero__label">Frontend Engineer</span>
+
+      <h1 class="hero__title">
+        Building clean, scalable, and
+        <span>impactful</span> web experiences.
+      </h1>
+
+      <p class="hero__description">
+        I’m Habeeb, a frontend engineer focused on crafting responsive,
+        accessible, and performance-driven interfaces using modern web
+        technologies.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">View Projects</a>
+        <a href="#contact" class="btn btn--outline">Contact Me</a>
+      </div>
+    </div>
+
+    <!-- Hero Image -->
+    <div class="hero__image">
+      <img src="assets/images/hero-image.jpg" alt="Habeeb Frontend Engineer" />
+    </div>
+
+  </div>
+</section>
+
+  <section class="about section" id="about">
+  <div class="about__container container">
+
+    <div class="about__intro">
+      <h2 class="section__title">About Me</h2>
+      <p class="section__subtitle">
+        I approach frontend engineering as a balance between
+        thoughtful design, clean architecture, and real-world usability.
+      </p>
+    </div>
+
+    <div class="about__content">
+
+      <div class="about__text">
+        <p>
+          I’m a frontend engineer who focuses on building interfaces that
+          are intuitive, maintainable, and performant. I care deeply about
+          how users interact with products and how codebases scale over time.
+        </p>
+
+        <p>
+          My work emphasizes semantic HTML, modern CSS, and well-structured
+          JavaScript. I believe great frontend engineering happens where
+          aesthetics meet logic, and where attention to detail is never optional.
+        </p>
+      </div>
+
+      <div class="about__principles">
+        <div class="principle">
+          <i class="ri-layout-2-line"></i>
+          <h3>Structure First</h3>
+          <p>
+            I prioritize semantic structure and clarity before adding
+            visual or interactive layers.
+          </p>
+        </div>
+
+        <div class="principle">
+          <i class="ri-speed-up-line"></i>
+          <h3>Performance Aware</h3>
+          <p>
+            Interfaces should be fast, responsive, and optimized
+            for real devices and networks.
+          </p>
+        </div>
+
+        <div class="principle">
+          <i class="ri-eye-line"></i>
+          <h3>User-Centered</h3>
+          <p>
+            Every decision is guided by accessibility, usability,
+            and long-term user experience.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="skills section" id="skills">
+  <div class="skills__container container">
+
+    <div class="skills__intro">
+      <h2 class="section__title">Skills & Tooling</h2>
+      <p class="section__subtitle">
+        The tools and technologies I use to design, build, and ship
+        production-ready frontend experiences.
+      </p>
+    </div>
+
+    <div class="skills__groups">
+
+      <!-- Core Frontend -->
+      <div class="skills__group">
+        <h3 class="skills__group-title">Core Frontend</h3>
+        <ul class="skills__list">
+          <li><i class="ri-html5-line"></i>HTML5 (Semantic & Accessible)</li>
+          <li><i class="ri-css3-line"></i>CSS3 (Flexbox, Grid, Animations)</li>
+          <li><i class="ri-javascript-line"></i>JavaScript (ES6+)</li>
+        </ul>
+      </div>
+
+      <!-- Frameworks & Libraries -->
+      <div class="skills__group">
+        <h3 class="skills__group-title">Libraries & Frameworks</h3>
+        <ul class="skills__list">
+          <li><i class="ri-reactjs-line"></i>React</li>
+          <li><i class="ri-git-branch-line"></i>Git & GitHub</li>
+          <li><i class="ri-npmjs-line"></i>NPM</li>
+        </ul>
+      </div>
+
+      <!-- Tooling & Workflow -->
+      <div class="skills__group">
+        <h3 class="skills__group-title">Tooling & Workflow</h3>
+        <ul class="skills__list">
+          <li><i class="ri-terminal-line"></i>Command Line</li>
+          <li><i class="ri-layout-masonry-line"></i>Responsive Design</li>
+          <li><i class="ri-search-eye-line"></i>Debugging & Optimization</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="projects section" id="projects">
+  <div class="projects__container container">
+
+    <div class="projects__intro">
+      <h2 class="section__title">Selected Projects</h2>
+      <p class="section__subtitle">
+        A selection of projects where I focused on clean architecture,
+        performance, and user experience.
+      </p>
+    </div>
+
+    <div class="projects__list">
+
+      <!-- Project 1 -->
+    <article class="project">
+  <div class="project__image">
+    <img src="assets/images/hotel-project.jpg" alt="Hotel booking website interface" />
+  </div>
+
+  <div class="project__content">
+    <h3 class="project__title">Hotel Booking Website</h3>
+    <p class="project__description">
+      A responsive hotel booking interface built with a strong
+      focus on layout consistency, accessibility, and user flow.
+    </p>
+
+    <ul class="project__stack">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+
+    <div class="project__links">
+      <a href="https://hotel-website-chi-one.vercel.app/" class="project__link">
+        Live Demo <i class="ri-arrow-right-up-line"></i>
+      </a>
+      <a href="https://github.com/hab-debug/Hotel-website" class="project__link">
+        Source Code <i class="ri-github-line"></i>
+      </a>
+    </div>
+  </div>
+</article>
+
+
+  <!-- project 2 -->
+
+    <article class="project">
+  <div class="project__image">
+    <img src="assets/images/university-project.jpg" alt="University website interface" />
+  </div>
+
+  <div class="project__content">
+    <h3 class="project__title">University Website</h3>
+    <p class="project__description">
+      A responsive hotel booking interface built with a strong
+      focus on layout consistency, accessibility, and user flow.
+    </p>
+
+    <ul class="project__stack">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+
+    <div class="project__links">
+      <a href="https://university-psi-eight.vercel.app/" class="project__link">
+        Live Demo <i class="ri-arrow-right-up-line"></i>
+      </a>
+      <a href="https://github.com/hab-debug/university" class="project__link">
+        Source Code <i class="ri-github-line"></i>
+      </a>
+    </div>
+  </div>
+</article>
+
+
+      <!-- Project 3 -->
+      <article class="project">
+  <div class="project__image">
+    <img src="assets/images/food-project.jpg" alt="food website interface" />
+  </div>
+
+  <div class="project__content">
+    <h3 class="project__title">Food Delivery Platform</h3>
+    <p class="project__description">
+      A responsive hotel booking interface built with a strong
+      focus on layout consistency, accessibility, and user flow.
+    </p>
+
+    <ul class="project__stack">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+
+    <div class="project__links">
+      <a href="https://food-delivery-sandy-rho.vercel.app/" class="project__link">
+        Live Demo <i class="ri-arrow-right-up-line"></i>
+      </a>
+      <a href="https://github.com/hab-debug/food-delivery" class="project__link">
+        Source Code <i class="ri-github-line"></i>
+      </a>
+    </div>
+  </div>
+</article>
+
+<!-- Project 4 -->
+
+<article class="project">
+  <div class="project__image">
+    <img src="assets/images/car-project.jpg" alt="car website interface" />
+  </div>
+
+  <div class="project__content">
+    <h3 class="project__title">Car Website</h3>
+    <p class="project__description">
+      A responsive hotel booking interface built with a strong
+      focus on layout consistency, accessibility, and user flow.
+    </p>
+
+    <ul class="project__stack">
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+
+    <div class="project__links">
+      <a href="https://car-websites-ivory.vercel.app/" class="project__link">
+        Live Demo <i class="ri-arrow-right-up-line"></i>
+      </a>
+      <a href="https://github.com/hab-debug/car-websites" class="project__link">
+        Source Code <i class="ri-github-line"></i>
+      </a>
+    </div>
+  </div>
+</article>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="experience section" id="experience">
+  <div class="experience__container container">
+
+    <div class="experience__intro">
+      <h2 class="section__title">How I Work</h2>
+      <p class="section__subtitle">
+        My approach to frontend engineering balances clarity,
+        collaboration, and long-term maintainability.
+      </p>
+    </div>
+
+    <div class="experience__steps">
+
+      <div class="step">
+        <span class="step__number">01</span>
+        <div class="step__content">
+          <h3>Understand the Problem</h3>
+          <p>
+            I start by understanding the product goals, user needs,
+            and technical constraints before writing any code.
+          </p>
+        </div>
+      </div>
+
+      <div class="step">
+        <span class="step__number">02</span>
+        <div class="step__content">
+          <h3>Plan the Structure</h3>
+          <p>
+            I define semantic HTML structure, layout systems, and
+            component boundaries to keep the codebase clean.
+          </p>
+        </div>
+      </div>
+
+      <div class="step">
+        <span class="step__number">03</span>
+        <div class="step__content">
+          <h3>Build & Iterate</h3>
+          <p>
+            I implement features incrementally, test across devices,
+            and refine interactions based on feedback.
+          </p>
+        </div>
+      </div>
+
+      <div class="step">
+        <span class="step__number">04</span>
+        <div class="step__content">
+          <h3>Optimize & Polish</h3>
+          <p>
+            I focus on performance, accessibility, and small details
+            that elevate the overall user experience.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="contact section" id="contact">
+  <div class="contact__container container">
+
+    <div class="contact__intro">
+      <h2 class="section__title">Let’s Work Together</h2>
+      <p class="section__subtitle">
+        I’m always open to discussing frontend projects, collaborations, or job opportunities.
+      </p>
+    </div>
+
+    <div class="contact__content">
+
+      <!-- Contact Form -->
+      <form action="#" class="contact__form">
+        <div class="form__group">
+          <input type="text" name="name" placeholder="Your Name" required />
+        </div>
+        <div class="form__group">
+          <input type="email" name="email" placeholder="Your Email" required />
+        </div>
+        <div class="form__group">
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary">Send Message</button>
+      </form>
+
+      <!-- Optional Contact Info -->
+      <div class="contact__info">
+        <h3>Other Ways to Reach Me</h3>
+        <ul>
+          <li><i class="ri-mail-line"></i> aiyelabegan40@gmail.com</li>
+          <li><i class="ri-phone-line"></i> +234 705 123 4425</li>
+          <li><i class="ri-github-line"></i> <a href="https://github.com/hab-debug">github.com/hab-debug</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="footer__container container">
+    
+    <a href="#" class="footer__logo">
+      Habeeb<span>.</span>
+    </a>
+
+    <p class="footer__copy">
+      &copy; 2026 Habeeb. All rights reserved.
+    </p>
+
+    <div class="footer__socials">
+      <a href="https://github.com/hab-debug" target="_blank"><i class="ri-github-line"></i></a>
+      <a href="https://www.linkedin.com/in/habeeb-aiyelabegan-b3aaa6336/" target="_blank"><i class="ri-linkedin-line"></i></a>
+      <a href="aiyelabegan40@gmail.com"><i class="ri-mail-line"></i></a>
+    </div>
+
+  </div>
+</footer>
+
+
+
+
+  <!-- ScrollReveal -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+  <!-- JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
